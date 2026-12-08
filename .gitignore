@@ -39,3 +39,8 @@ yarn-error.*
 # generated native folders
 /ios
 /android
+
+# datos de origen (dumps/imágenes, ~200 MB) y temporales de desarrollo
+/data/
+.tmp-validate/
+.tmp-export/
